@@ -1,0 +1,90 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+lib/
+dist/
+build/
+coverage/
+.nyc_output/
+
+# Metro / React Native caches
+.expo/
+.expo-shared/
+metro-cache/
+
+# iOS / Android build artifacts
+android/app/build/
+android/.gradle/
+android/.idea/
+android/local.properties
+ios/build/
+ios/Pods/
+ios/DerivedData/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Package manager artifacts
+.pnp*
+.yarn/
+.yalc/
+yalc.lock
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs and diagnostics
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Editor directories and files
+.idea/
+.vscode/
+*.sw?
+*.swo
+*.swp
+*.tmp
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Jest
+jest-stare/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+.tmp/
+*.tmp
+
+# Lock files (keep package-lock.json for npm)
+# yarn.lock
+# pnpm-lock.yaml
+
+# Husky
+.husky/_
+
+# ESLint cache
+.eslintcache
+
+# Prettier cache
+.prettiercache
+
+# Storybook
+storybook-static/
+
+# Misc
+*.tgz
+*.tar.gz
+
+#documentation
+docs/
